@@ -1,6 +1,6 @@
 **[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
-# Line Jet - F-16C Realistic Cold Start
+# F-16C Realistic Cold Start
 
 In a cold DCS F-16C some switches are already in the position for flight. This mod puts 36 of them where they belong in a parked jet, so you do the whole startup yourself.
 
