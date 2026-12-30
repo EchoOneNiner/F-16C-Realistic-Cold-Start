@@ -39,17 +39,17 @@ No mod manager is needed. The mod does not replace any file of the game.
 
 These switches are normally set for you. Now they are yours, and the engine does not start without fuel:
 
-- [ ] FUEL MASTER to ON, close the guard
-- [ ] ENG FEED to NORM
-- [ ] EPU to NORM, close the guard
-- [ ] AIR SOURCE to NORM
-- [ ] Oxygen supply lever to ON
-- [ ] ENGINE ANTI ICE to AUTO
-- [ ] C & I to UFC
-- [ ] RF switch to NORM
-- [ ] Radios, ILS, TACAN and the volume knobs
-- [ ] Interior and exterior lights
-- [ ] HUD switches
+- FUEL MASTER to ON, close the guard
+- ENG FEED to NORM
+- EPU to NORM, close the guard
+- AIR SOURCE to NORM
+- Oxygen supply lever to ON
+- ENGINE ANTI ICE to AUTO
+- C & I to UFC
+- RF switch to NORM
+- Radios, ILS, TACAN and the volume knobs
+- Interior and exterior lights
+- HUD switches
 
 ## Change it to your liking
 
