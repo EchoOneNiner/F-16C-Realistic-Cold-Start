@@ -66,7 +66,6 @@ The fourth number is the position. Delete a line to leave that switch as DCS has
 - Tested with the PoBIT F-16V installed. The mod uses only switches of the standard DCS F-16C.
 - The automatic startup of DCS may not move all of these switches. Check the list above if you use it.
 - The switches are set once, when you enter the jet. After that the mod does nothing.
-- For flight simulation only.
 
 ## Uninstall
 
